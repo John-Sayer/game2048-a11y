@@ -1,0 +1,28 @@
+{
+  "description": "2048 无障碍版 · 微信小游戏",
+  "compileType": "game",
+  "libVersion": "3.0.0",
+  "appid": "touristappid",
+  "projectname": "game2048-a11y",
+  "packOptions": {
+    "ignore": [
+      {
+        "type": "file",
+        "value": "index.html"
+      },
+      {
+        "type": "file",
+        "value": "README.md"
+      }
+    ]
+  },
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": false,
+    "minified": false,
+    "newFeature": true
+  },
+  "condition": {}
+}

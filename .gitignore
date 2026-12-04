@@ -1,0 +1,13 @@
+# Editor and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# WeChat DevTools local files
+project.private.config.json
+node_modules/
+
+# Local runtime
+*.log
+__pycache__/

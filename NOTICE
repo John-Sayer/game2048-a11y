@@ -1,0 +1,18 @@
+game2048-a11y
+
+This product is licensed under the Apache License, Version 2.0.
+
+Third-party components and services:
+
+- "2048" game concept: created by Gabriele Cirulli and released under the
+  MIT License. This repository is an independent implementation; no code
+  from the original project is included.
+- WeChat Mini Game runtime and WeChat DevTools: proprietary software by
+  Tencent. They are not included in this repository. Building or running
+  the game requires the user to install WeChat DevTools and accept its
+  license terms.
+- No third-party images, fonts, music, or sound files are included.
+  Sound effects are synthesized at runtime with WebAudio.
+
+The names of the copyright holders may not be used to endorse or promote
+products derived from this software without specific prior written permission.
